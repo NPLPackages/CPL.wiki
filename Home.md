@@ -17,5 +17,6 @@ Better just one syntax like function-expression.
 `variables`: intersection of words
 
 ### References
-https://en.wikipedia.org/wiki/Literate_programming     
-http://inform7.com/
+- https://en.wikipedia.org/wiki/Literate_programming     
+- http://inform7.com/
+- https://github.com/NPLPackages/CPL/issues/1
